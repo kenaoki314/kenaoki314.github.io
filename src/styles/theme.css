@@ -1,0 +1,22 @@
+:root {
+  color-scheme: dark;
+  --lab: #101216;
+  --ice: #a8dafa;
+  --base: #050608;
+  --surface: #141517;
+  --line: #e8e6df33;
+  --bright: #e8e6df;
+  --soft: #aaacaf;
+  --muted: #898b8d;
+  --accent: #e66b32;
+  --gold: #c9ae79;
+  --cyan: var(--gold);
+  --display: 'Space Grotesk Variable', sans-serif;
+  --body: 'Inter Variable', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --gutter: clamp(24px, 5vw, 120px);
+  --head: 98px;
+  --foot: 84px;
+  --radius: 2px;
+  --panel: 40vw;
+}

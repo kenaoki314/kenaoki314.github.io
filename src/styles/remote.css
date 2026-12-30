@@ -1,0 +1,161 @@
+.remote {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse at 55% 40%, #3768ad22, transparent 70%);
+}
+.remote.landed {
+  background: black;
+  animation: emerge 1.8s both;
+}
+.remote .label {
+  pointer-events: auto;
+  color: #d5e7f5;
+  white-space: nowrap;
+  padding: 5px;
+}
+.remote .label:hover,
+.remote .earned {
+  color: var(--gold);
+}
+.deepBack,
+.crossTitle,
+.crossSkip,
+.remoteTitle,
+.remoteOptions,
+.oneDay {
+  position: absolute;
+  z-index: 4;
+}
+.deepBack,
+.remoteOptions,
+.crossSkip {
+  font-size: 14px;
+  display: flex;
+  gap: 22px;
+}
+.deepBack {
+  top: 26px;
+  right: 4vw;
+}
+.remoteOptions {
+  bottom: 26px;
+  right: 4vw;
+}
+.crossTitle {
+  top: 13%;
+  left: 0;
+  text-align: center;
+  width: 100%;
+}
+.remoteTitle {
+  top: 26px;
+  left: 4vw;
+  pointer-events: none;
+}
+.crossTitle h1,
+.remoteTitle h1 {
+  font: 400 clamp(17px, 1.7vw, 27px) var(--display);
+  letter-spacing: 0.13em;
+}
+.remoteTitle p,
+.crossTitle p,
+.goal p {
+  color: #b6c7d8;
+  margin: 9px 0;
+}
+.crossSkip {
+  bottom: 8%;
+  left: 0;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+.crossSkip small {
+  color: var(--ice);
+  font: 12px var(--mono);
+  text-align: center;
+}
+.goal {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, #06090feb, #06090f9e, transparent);
+  width: 40%;
+  padding: 6vh 4vw;
+  overflow: auto;
+  z-index: 4;
+}
+.goal .eyebrow {
+  margin: 48px 0 18px;
+}
+.goal h1 {
+  font-size: clamp(30px, 3.55vw, 65px);
+  margin-bottom: 24px;
+}
+.goal h2 {
+  font-size: 19px;
+  letter-spacing: -0.015em;
+  margin: 25px 0 10px;
+}
+.beacon {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 1px solid #efcc80;
+  background: #181921ad;
+  color: #f8d187;
+  border-radius: 50%;
+  padding: 8px;
+  box-shadow: 0 0 16px #ffe6a47a;
+}
+.oneDay {
+  font: 400 clamp(29px, 3.9vw, 62px) var(--display);
+  letter-spacing: -0.04em;
+  left: 66%;
+  top: 18%;
+  animation: emerge 4.6s 2s both;
+  pointer-events: none;
+}
+@keyframes emerge {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.landed .deepBack {
+  color: #a8a9aa;
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .goal {
+    top: 50%;
+    width: 100%;
+    padding: 24px 6vw;
+    background: #080a0ff7;
+  }
+  .goal .eyebrow {
+    margin: 22px 0 14px;
+  }
+  .remoteTitle {
+    top: 85px;
+  }
+  .remote .label {
+    font-size: 10px;
+    letter-spacing: 0.03em;
+  }
+  .oneDay {
+    top: 17%;
+    left: 55%;
+  }
+  .remote .deepBack {
+    top: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oneDay,
+  .remote.landed {
+    animation: none;
+  }
+}
